@@ -46,6 +46,8 @@ The dashboard includes:
 
 I also created charts to analyse attrition by department, overtime, age group, income band and job satisfaction. Slicers allow users to explore the data by department, gender, education and job role.
 
+![Employee Attrition Power BI Dashboard](Employee_Attrition_PBI.png)
+
 ## Key Insights
 
 The analysis highlighted several interesting patterns:
